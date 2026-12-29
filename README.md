@@ -3,6 +3,8 @@
 **Candidate:** Pushpendra Singh (Roll No: 23126041)  
 **Stack:** TypeScript · Node.js · Express · Temporal SDK · React · Vite · Tailwind CSS · Jest
 
+**Live** https://tripare-ai.vercel.app/
+
 A full-stack TypeScript monorepo that compares hotel rates across two mock suppliers (**Supplier A** and **Supplier B**) in parallel using **Temporal Workflows**, with retries for transient failures, a 5-second slow-supplier timeout, deterministic tie-breaking, and graceful mid-flight cancellation.
 
 ## At a Glance (For Reviewers):
