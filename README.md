@@ -1,3 +1,6 @@
+Name: Pushpendra Singh
+Roll No: 23126051
+
 # Hotel Rate Comparator using Temporal Workflows
 
 A TypeScript monorepo that compares hotel rates across two mock suppliers (**Supplier A** and **Supplier B**) in parallel using **Temporal Workflows**, with retries for transient failures, a 5-second slow-supplier timeout, and graceful mid-flight cancellation.
