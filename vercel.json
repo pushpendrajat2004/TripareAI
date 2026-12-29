@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://tripareai.onrender.com/api/:path*"
+    },
+    {
+      "source": "/supplierA/:path*",
+      "destination": "https://tripareai.onrender.com/supplierA/:path*"
+    },
+    {
+      "source": "/supplierB/:path*",
+      "destination": "https://tripareai.onrender.com/supplierB/:path*"
+    }
+  ]
+}
